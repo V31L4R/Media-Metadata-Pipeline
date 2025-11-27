@@ -1,0 +1,8 @@
+pandas
+duckdb
+jupyter
+mutagen
+Pillow
+python-dotenv
+tqdm
+great-expectations
